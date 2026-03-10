@@ -60,13 +60,13 @@ body {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 18px;
-  margin-top: 18px;
+  margin: 2vw 1vw 2vw 39vw;
 }
 
 .panel {
   background: rgb(255, 252, 250);
   border: 3px solid #5d0341;
-  padding: 12px;
+  padding: 70px 180px;
 }
 
 .panel h2 {
@@ -85,5 +85,14 @@ body {
 .row {
   display: flex;
   gap: 6px;
+}
+
+@media (max-width:600px){
+  .layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 18px;
+  margin: 15px 20px 15px 40px;
+}
 }
 </style>

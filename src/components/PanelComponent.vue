@@ -27,11 +27,11 @@ const expenses = ref([
 
 <template>
     <div class="panel">
-                <h2>Lista do dia</h2>
+                <h2 class="maior">Lista do dia</h2>
                 <table class="table">
                     <thead>
-                        <tr>
-                            <th>Descricao</th>
+                        <tr class="titulo">
+                            <th>Descrição</th>
                             <th>Categoria</th>
                             <th>Valor</th>
                             <th></th>
@@ -50,7 +50,7 @@ const expenses = ref([
                 </table>
 
                 <div class="summary">
-                    Total do dia: {{ total }}
+                    Total do dia: <span class="total">{{ total }}</span>
                 </div>
             </div>
 </template>
@@ -83,5 +83,31 @@ body {
   margin-top: 12px;
   font-size: 12px;
   color: #555;
+}
+
+.small-btn {
+
+background-color: #f4f4f4;
+border-color: #5d0341;
+border-radius: 4px;
+
+}
+
+.titulo {
+
+color: #5d0341;
+
+}
+
+.maior {
+
+color: #5d0341;
+
+}
+
+.total {
+
+color: #5d0341;
+
 }
 </style>
