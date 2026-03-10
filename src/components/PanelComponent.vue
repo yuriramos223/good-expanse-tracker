@@ -61,15 +61,19 @@ const expenses = ref([
 }
 
 body {
-  margin: 0;
+  margin: 0vw;
   font-family: Arial, sans-serif;
   background: #f4f4f4;
+}
+
+.panel{
+    margin: 10vw;
 }
 
 .table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 12px;
+  font-size: 16px;
 }
 
 .table th,
@@ -81,7 +85,7 @@ body {
 
 .summary {
   margin-top: 12px;
-  font-size: 12px;
+  font-size: 16px;
   color: #555;
 }
 
@@ -90,7 +94,7 @@ body {
 background-color: #f4f4f4;
 border-color: #5d0341;
 border-radius: 4px;
-
+cursor: pointer;
 }
 
 .titulo {
@@ -109,5 +113,34 @@ color: #5d0341;
 
 color: #5d0341;
 
+}
+
+@media (max-width:600px){
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid #eee;
+  padding: 6px;
+  text-align: left;
+}
+
+.summary {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #555;
+}
+
+.small-btn {
+
+background-color: #f4f4f4;
+border-color: #5d0341;
+border-radius: 4px;
+cursor: pointer;
+}
 }
 </style>

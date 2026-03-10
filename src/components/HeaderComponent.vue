@@ -67,7 +67,7 @@ body {
 .header h1 {
   color: #5d0341;
   margin: 0;
-  font-size: 13px;
+  font-size: 17px;
 }
 
 nav {
