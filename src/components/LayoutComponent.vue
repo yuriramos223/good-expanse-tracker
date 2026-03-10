@@ -46,6 +46,16 @@ function clearAll() {
 
 <style scoped>
 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
 .layout {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -76,6 +86,4 @@ function clearAll() {
   display: flex;
   gap: 6px;
 }
-
-
 </style>

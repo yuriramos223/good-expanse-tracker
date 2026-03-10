@@ -54,3 +54,34 @@ const expenses = ref([
                 </div>
             </div>
 </template>
+
+<style scoped>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid #eee;
+  padding: 6px;
+  text-align: left;
+}
+
+.summary {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #555;
+}
+</style>
