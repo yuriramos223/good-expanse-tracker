@@ -60,7 +60,7 @@ body {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 18px;
-  margin: 2vw 1vw 2vw 39vw;
+  margin: 2vw 1vw 2vw 30vw;
 }
 
 .panel {
@@ -93,9 +93,10 @@ body {
   color: white;
   background-color: #5d0341;
   border: none;
-  font-size: 15px;
+  font-size: 12px;
   border-radius: 2px;
   cursor: pointer;
+  padding: 2px 15px;
 }
 
 @media (max-width:600px){
@@ -103,13 +104,13 @@ body {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 10px;
-  margin: 2vw 1vw 2vw 11vw;
+  margin: 2vw 1vw 2vw 10vw;
 }
 
 .panel {
   background: rgb(255, 252, 250);
   border: 2px solid #5d0341;
-  padding: 30px 60px;
+  padding: 30px 50px;
 }
 
 .panel h2 {
